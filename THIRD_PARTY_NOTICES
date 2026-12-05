@@ -1,0 +1,15 @@
+bqn-kernel is licensed under MIT (see LICENSE). Native wheels also contain
+the following unmodified third-party code.
+
+CBQN 0.12.0, revision b4db324a99d6590d91b9b09bc36847f3254c1543
+  Used under MPL-2.0 (LICENSE-MPL2)
+
+BQN compiler and runtime bytecode, revision 156b47caf895f6706811c5c34bbbbaf192b8018b
+  Generated from BQN revision 64448624f9ccf05f34e0d015640079b5cab7dff9
+  ISC (LICENSE-BQN-ISC)
+
+Timsort (part of CBQN), MIT (LICENSE-MIT-sort)
+Ryu (part of CBQN), used under BSL-1.0 (LICENSE-Boost)
+
+Corresponding source, including CBQN's submodules, is published with each
+release as cbqn-0.12.0-sources.tar.gz.
